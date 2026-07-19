@@ -1,0 +1,6 @@
+{
+  "name": "LifeOS AI",
+  "description": "A beautiful futuristic full-stack AI operating system and daily companion that acts as an intelligent layer over goals, habit tracking, daily planning, project deadlines, notes, and productivity analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
