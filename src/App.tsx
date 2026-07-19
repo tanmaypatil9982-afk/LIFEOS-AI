@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { onAuthStateChanged, signOut } from "firebase/auth";
 import { 
   collection, 
@@ -806,6 +807,7 @@ This workspace holds details on the high-level roadmap.
         </main>
 
       </div>
+      <SpeedInsights />
     </div>
   );
 }
