@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import { onAuthStateChanged, signOut } from "firebase/auth";
 import { 
   collection, 
@@ -806,6 +807,7 @@ This workspace holds details on the high-level roadmap.
         </main>
 
       </div>
+      <Analytics />
     </div>
   );
 }
