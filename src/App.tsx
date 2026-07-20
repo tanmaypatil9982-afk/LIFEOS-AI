@@ -47,6 +47,9 @@ import {
   Terminal 
 } from "lucide-react";
 
+// Vercel Web Analytics
+import { Analytics } from "@vercel/analytics/react";
+
 export default function App() {
   const [user, setUser] = useState<{ uid: string; displayName: string; email: string; isGuest: boolean } | null>(null);
   const [isAuthLoading, setIsAuthLoading] = useState(true);
@@ -806,6 +809,7 @@ This workspace holds details on the high-level roadmap.
         </main>
 
       </div>
+      <Analytics />
     </div>
   );
 }
